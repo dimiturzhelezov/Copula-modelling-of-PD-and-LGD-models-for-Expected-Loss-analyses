@@ -1,6 +1,7 @@
 # Copula-modelling-of-PD-and-LGD-models-for-Expected-Loss-analyses
 
-Dimitar Zhelezov, MSc in Mathematical Modelling in Economics
+## Dimitar Zhelezov, MSc in Mathematical Modelling in Economics
+
 
 
 Are the default rate (PD) and the loss given default (LGD) of a loan portfolio dependent, and how much does this matter for the tail of the loss distribution?
