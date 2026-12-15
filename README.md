@@ -1,5 +1,8 @@
 # Copula-modelling-of-PD-and-LGD-models-for-Expected-Loss-analyses
 
+Dimitar Zhelezov, MSc in Mathematical Modelling in Economics
+
+
 Are the default rate (PD) and the loss given default (LGD) of a loan portfolio dependent, and how much does this matter for the tail of the loss distribution?
 
 This project measures the dependence between the 12-month default rate and the LGD of quarterly loan cohorts in two P2P consumer loan portfolios (**Estonia** and **Finland**) from Bondora / Go & Grow. It models the dependence with copulas and uses Monte Carlo simulation to compare the loss distribution with the independence assumption. Eurostat unemployment data are used as a second, independent source to check the link with the economy.
